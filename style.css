@@ -31,7 +31,7 @@ h1 span{color:var(--blue)}
 .button svg,.steps svg{width:21px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .example{position:relative;font-size:min(.9vw,11.5px);height:44em}
 .example:before{content:"";position:absolute;inset:-65% -60%;background:repeating-radial-gradient(circle,transparent 0 5em,#ffffff85 5em calc(5em + 1px));mask-image:radial-gradient(circle,#000 30%,transparent 68%)}
-.example img{position:absolute;width:26em;height:39em;object-fit:cover;left:9%;top:4%;transform:rotate(-11deg);border-radius:.7em;box-shadow:0 2px 1px #968060,0 2em 4em -1em #12396f66}
+.example img{position:absolute;width:21.3em;height:39.9em;object-fit:cover;left:11%;top:4%;transform:rotate(-11deg);border-radius:.7em;box-shadow:0 2px 1px #968060,0 2em 4em -1em #12396f66}
 .quote,dialog{background:white;border-radius:1.8em;box-shadow:0 2em 5em -1em #0a317343,0 2px 6px #0c327514}
 .quote{position:absolute;right:1%;bottom:2%;width:26em;padding:2em}
 strong{font-size:1.65em;letter-spacing:-.04em}
@@ -79,7 +79,7 @@ nav{font-size:14px;gap:14px}
 nav a:first-child{display:none}
 .intro p{font-size:17px}
 .example{height:55em}
-.example img{left:7%;width:29em;height:43.5em}
+.example img{left:9%;width:23.2em;height:43.5em}
 .quote{font-size:clamp(9px,2.45vw,11px);right:0;padding:1.45em;width:23em}
 .label{margin-top:.75em}
 .caption{padding-top:.6em}
